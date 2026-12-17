@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         SONAR_PROJECT_KEY = 'my-devops-app'
-        DOCKER_SERVER_IP  = '<DOCKER_IP>'
+        DOCKER_SERVER_IP  = '3.25.63.183'
         IMAGE_NAME        = 'my-devops-app:latest'
         APP_PORT          = '80'
     }
